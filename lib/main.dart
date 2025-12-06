@@ -25,7 +25,7 @@ class TasbeehHome extends StatefulWidget {
 class _TasbeehHomeState extends State<TasbeehHome> {
   int _count = 0;
   int _rounds = 0;
-  final int _roundSize = 33; // عدد التسبيحات لكل دورة (يمكن تغييره)
+  final int _roundSize = 33;
   List<String> _dhikr = [
     'سبحان الله',
     'الحمد لله',
@@ -53,7 +53,7 @@ class _TasbeehHomeState extends State<TasbeehHome> {
     setState(() {
       if (_count > 0) {
         _count--;
-        // إعادة حساب الدورة ومؤشر الذكر
+
         _rounds = (_count / _roundSize).floor();
         _dhikrIndex = (_dhikrIndex - 1) % _dhikr.length;
         if (_dhikrIndex < 0) _dhikrIndex += _dhikr.length;
